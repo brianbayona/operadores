@@ -13,8 +13,6 @@ if (usuario === "admin" && contraseña === "1234") {
     console.log("Acceso denegado");
 }
 
-
-
 // -----------------------------
 // 2. Calcular precio de entradas al cine
 // -----------------------------
@@ -40,8 +38,6 @@ if (estudiante === "si") {
 
 console.log("El precio de la entrada es: " + precio);
 
-
-
 // -----------------------------
 // 3. Clasificación de números
 // -----------------------------
@@ -64,15 +60,11 @@ if (numero % 2 === 0) {
     console.log("El número es impar");
 }
 
-
-
 // -----------------------------
 // 4. Menú de cajero automático
 // -----------------------------
 
-let opcion = parseInt(prompt(
-"Seleccione una opción:\n1. Consultar saldo\n2. Retirar dinero\n3. Depositar dinero\n4. Salir"
-));
+let opcion = parseInt(prompt("Seleccione una opción:\n1. Consultar saldo\n2. Retirar dinero\n3. Depositar dinero\n4. Salir"));
 
 switch (opcion) {
     case 1:
@@ -94,8 +86,6 @@ switch (opcion) {
     default:
         console.log("Opción inválida");
 }
-
-
 
 // -----------------------------
 // 5. Sistema de calificaciones
